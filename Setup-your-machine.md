@@ -54,12 +54,12 @@ You have two options:
 
 ---
 
-_In class, we will see how to create _virtual environments_. This will involve installing ipykernel and to add a new _kernel_ for this course. This will help you maintaining a clean Python installation_
-         - First of all, open Visula Studio Code, and do _open folder_. This is going to be a folder containing python/jupyter files
-              - You can repeat this procedure for any folder you like
-              - I recommend using a different folder per different project, following this procedure. 
-         - Click on Select Kernel in the top right of Visual Studio Code. Pick Select Another Kernel, Python Environments, Create Python Environment, Venv .... 
-         - Now pick the suggested Python installation.
+In class, we will see how to create _virtual environments_. This will involve installing ipykernel and to add a new _kernel_ for this course. This will help you maintaining a clean Python installation
+- First of all, open Visula Studio Code, and do _open folder_. This is going to be a folder containing python/jupyter files
+  - You can repeat this procedure for any folder you like
+  - I recommend using a different folder per different project, following this procedure. 
+  - Click on Select Kernel in the top right of Visual Studio Code. Pick Select Another Kernel, Python Environments, Create Python Environment, Venv .... 
+  - Now pick the suggested Python installation.
 
 This will have the effect of installing a new virtual environment .venv in the folder. This is nothing more than a copy of the main python installation contained in your computer. Any python library or setting will be added to this folder, without altering the original python installation. This also has the benefit of having different python installations/configurations per project, guaranteeing that old projects will keep working also in the future. 
 Now you can select it by clicking again in Select Another Kernel, Select a Python Environment, and pick .venv
