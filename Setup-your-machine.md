@@ -28,6 +28,8 @@ You have two options:
         - Explain code
         - Debug and clean code, etc
         - __[Read here for further details](https://code.visualstudio.com/docs/copilot/overview)__
+   1. If you are a chatgpt user, you may also want to install Codex
+      - It is like the copilot above, but more powerful and based on chatgpt
 
    1. _[Optional] It is convenient to install ipykernel and to add a new _kernel_ for this course. This will help you maintaining a clean Python installation_ _You can do it in an easier way, or in a more complex/advanced way_
       - _EASIER WAY_
