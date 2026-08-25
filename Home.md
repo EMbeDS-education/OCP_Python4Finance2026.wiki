@@ -1,6 +1,6 @@
 This is the home page of the github wiki 
-- collecting all material of __classes 1,2,3,4__ of the 
-- __ONLINE CERTIFICATION PROGRAM PYTHON PER LA FINANZA 2026 @ POLIMI Graduate School of Management__
+- collecting all material of __classes 1,2,3,4,5__ of the 
+- [__ONLINE CERTIFICATION PROGRAM PYTHON PER LA FINANZA 2026 @ POLIMI Graduate School of Management__](https://readymag.website/u4276589600/PC-python-finanza-2026/7/)
 - held by Andrea Vandin andrea.vandin@santannapisa.it
 
 These classes can be divided in two macro topics:
