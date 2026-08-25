@@ -31,23 +31,15 @@ You have two options:
    1. If you are a chatgpt user, you may also want to install Codex
       - It is like the copilot above, but more powerful and based on chatgpt
 
-   1. _[Optional] It is convenient to install ipykernel and to add a new _kernel_ for this course. This will help you maintaining a clean Python installation_ _You can do it in an easier way, or in a more complex/advanced way_
-      - _EASIER WAY_
+   - _[Optional] In class, we will see how to create _virtual environments_. This will involve installing ipykernel and to add a new _kernel_ for this course. This will help you maintaining a clean Python installation_
+         - First of all, open Visula Studio Code, and do _open folder_. This is going to be a folder containing python/jupyter files
+              - You can repeat this procedure for any folder you like
+              - I recommend using a different folder per different project, following this procedure. 
          - Click on Select Kernel in the top right of Visual Studio Code. Pick Select Another Kernel, Python Environments, Create Python Environment, Venv .... 
-         - Now pick the suggested Python installation. A virtual environment .venv should be installed. Now you can select it by clicking again in Select Another Kernel, Select a Python Environment, and pick .venv
-      - _ADVANCED more complex WAY_ 
-         - _At the bottom of Visual Studio Code you should find a menu with POBLEMS, OUTPUT, DEBUG CONSOL, TERMINAL..._ 
-         - _Click on the tab terminal. Navigate to a directory where you want to store configurations for this course (__not the code__, but any library installed): `cd the/directory/path`_
-         - _Create a new virtual environment: `python -m venv  env_py4fin_2025`_
-         - _Then activate it:_
-            -	_Linux/Mac: `source env_py4fin_2025/bin/activate`_
-            -	_Windows: `env_py4fin_2025\Scripts\activate`_
-         - _Install ipykernel: `python -m pip install ipykernel`_
-         - _Install a new kernel `python -m ipykernel install --user --name=env_py4fin_2025`_
-         - _Deactivate the virtual environment:_
-            -	_Linux/Mac: `deactivate`_
-            -	_Windows: `env_py4fin_2025\Scripts\deactivate.bat`_ 
-         - _Now, click on Select Kernel in the top right of Visual Studio Code. Pick Select Another Kernel, Jupyter Kernel. Click on the refresh arrow, and the newly created kernel should appear_
+         - Now pick the suggested Python installation.
+
+This will have the effect of installing a new virtual environment .venv in the folder. This is nothing more than a copy of the main python installation contained in your computer. Any python library or setting will be added to this folder, without altering the original python installation. This also has the benefit of having different python installations/configurations per project, guaranteeing that old projects will keep working also in the future. 
+Now you can select it by clicking again in Select Another Kernel, Select a Python Environment, and pick .venv
 
 
 ### Test your system - Case Visual Studio Code
