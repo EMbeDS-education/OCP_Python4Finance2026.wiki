@@ -28,7 +28,7 @@ You have two options:
         - Explain code
         - Debug and clean code, etc
         - __[Read here for further details](https://code.visualstudio.com/docs/copilot/overview)__
-   1. If you are a chatgpt user, you may also want to install Codex
+   1. If you are a chatgpt user, you may also want to install [Codex](https://learn.chatgpt.com/docs/codex/ide)
       - It is like the copilot above, but more powerful and based on chatgpt
 
 
