@@ -35,7 +35,7 @@ You have two options:
 ---
 
 
-### Test your system - Case Visual Studio Code
+### Test your system - 
 1. Open Visual Studio Code, 
 2. Click on `New File`, and select `Jupyter Notebook`. This will create a new file `.ipynb`
    - ![A screenshot of VSC](https://raw.githubusercontent.com/EMbeDS-education/OCP_Python4Finance2025/main/vsc.png)
@@ -53,6 +53,7 @@ You have two options:
 
 
 ---
+### On Virtual Environments - _no need to do anything now, reference material for class_
 
 In class, we will see how to create _virtual environments_. This will involve installing ipykernel and to add a new _kernel_ for this course. This will help you maintaining a clean Python installation
 - First of all, open Visula Studio Code, and do _open folder_. This is going to be a folder containing python/jupyter files
