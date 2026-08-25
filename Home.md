@@ -13,6 +13,8 @@ These classes can be divided in two macro topics:
   - Numpy and its _arrays_: the python library for numerical computation
   - Pandas and its _dataframes_: the python library for tabular data
 
+In all classes, we will show how to exploit modern code editors and modern AI techniques to ease and speedup coding, as well as to improve the quality of the product
+
 ---
 
 ## Get the _slides_ (Jupyter notebooks) used in class
