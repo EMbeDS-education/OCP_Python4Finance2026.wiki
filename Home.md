@@ -4,7 +4,7 @@ This is the home page of the github wiki
 - held by Andrea Vandin andrea.vandin@santannapisa.it
 
 These classes can be divided in two macro topics:
-- Classes 1, 2: introduction to python programming
+- Classes 1, 2, 3: introduction to python programming
   - Introduction to python
   - Towards more complex code: Data structures and algorithms
   - Towards higher quality code: Modularization and object-oriented programming
