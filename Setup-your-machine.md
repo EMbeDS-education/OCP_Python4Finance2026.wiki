@@ -32,6 +32,10 @@ You have two options:
       - It is like the copilot above, but more powerful and based on chatgpt
 
 
+> Note for IT staff helping configuring to complex/remote configurations:
+> - During the course, we will install additional libraries using `pip`, and we will create virtual environments
+> - In previous editions, there have been problems with these features when 'connecting' the visual studio client of students with remote servers. For the sake of this course, we recommend standard installations on laptops
+
 ---
 
 
