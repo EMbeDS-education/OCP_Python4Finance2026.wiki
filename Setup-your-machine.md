@@ -35,7 +35,7 @@ You have two options:
 ---
 
 
-### Test your system - 
+### Test your system
 1. Open Visual Studio Code, 
 2. Click on `New File`, and select `Jupyter Notebook`. This will create a new file `.ipynb`
    - ![A screenshot of VSC](https://raw.githubusercontent.com/EMbeDS-education/OCP_Python4Finance2025/main/vsc.png)
