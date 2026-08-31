@@ -8,7 +8,7 @@ You have two options:
 
 We remark that we discourage the use of Google colab. However, we mention it as it could be convenient in case of initial configuration problems.
 
-## Do not install anything, use Google Colab (Option 0)
+## Do not install anything, use Google Colab (Option 0 - DEPRECATED)
 > You don't need any installation if you only use Colab<br/>
 > Used Jupyter notebooks will be made available with suitable links 
 > - [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/notebooks/intro.ipynb)
