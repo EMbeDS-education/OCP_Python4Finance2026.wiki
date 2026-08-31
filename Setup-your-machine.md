@@ -3,9 +3,10 @@ This page explains how to install Python and an editor for 'jupyter notebooks'
 
 You have two options:
 
-0. Do not install anything, and use Google colab (the _google doc for python_)
+0. Do not install anything, and use Google colab (the _google doc for python_) [DEPRECATED]
 1. __Install the open source free and standalone desktop application by Microsoft: Visual Studio Code [SUGGESTED]__
 
+We remark that we discourage the use of Google colab. However, we mention it as it could be convenient in case of initial configuration problems.
 
 ## Do not install anything, use Google Colab (Option 0)
 > You don't need any installation if you only use Colab<br/>
