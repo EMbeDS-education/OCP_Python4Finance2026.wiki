@@ -14,7 +14,7 @@ We remark that we discourage the use of Google colab. However, we mention it as 
 > - [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/notebooks/intro.ipynb)
 
 ## Install Visual Studio Code (Option 1 - SUGGESTED)
-1. Visit the download of Python, and install the latest one (we suggest 3.14)
+1. Visit the [download page of Python](https://www.python.org/downloads/), and install the latest one (we suggest 3.14)
 1. Visit the download page of Visual Studio Code https://code.visualstudio.com/Download
 1. Download and install the right distribution
 1. Open Visual Studio Code, 
