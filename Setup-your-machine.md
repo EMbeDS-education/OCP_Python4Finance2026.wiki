@@ -48,7 +48,6 @@ We remark that we discourage the use of Google colab. However, we mention it as 
    - ![A screenshot of VSC](https://raw.githubusercontent.com/EMbeDS-education/OCP_Python4Finance2025/main/vsc.png)
 1. Write `%pip install ipykernel` in the first cell of the notebook as shown in the screenshot below.
    - ![Install ipykernel](https://github.com/EMbeDS-education/OCP_Python4Finance2026/raw/main/vsc_pip_ipykernel.jpg)
-OCP_Python4Finance2026/blob/main/vsc_pip_ipykernel.jpg
 1. Click on the _play_ triangle on the left of the cell, and select `Select Another Kernel`, and then `Python environments` and pick one from the obtained list (e.g., Python 3.x.yy) 
    - Either a python package will be installed, or messages like 'Requirement already satisfied' will be shown
    - ![Install ipykernel](https://github.com/EMbeDS-education/OCP_Python4Finance2026/raw/main/vsc_pip_ipykernel_executed.jpg)
