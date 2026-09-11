@@ -21,6 +21,7 @@ We remark that we discourage the use of Google colab. However, we mention it as 
    1. Click on Extensions (the for squares in the picture), write `@recommended:languages` (with no spaces before and after) 
       - ![Install python and jupyter support](https://github.com/EMbeDS-education/IProML-GSSI-20232024/raw/main/InstallVisualStudioCode.png)
    1. Install both Python and Jupyter
+      - These are extensions (plugins) of Visual Studio to handle python
    1. You should now be good to go
    1. You may also want to install
       - GitHub Copilot
