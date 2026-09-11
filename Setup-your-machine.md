@@ -49,8 +49,8 @@ We remark that we discourage the use of Google colab. However, we mention it as 
 1. Write `%pip install ipykernel` in the first cell of the notebook as shown in the screenshot below.
 1. Click on the _play_ triangle on the left of the cell, and select `Select Another Kernel`, and then `Python environments` and pick one from the obtained list (e.g., Python 3.x.yy) 
    - Either a python package will be installed, or messages like 'Requirement already satisfied' will be shown
-1. click on `+ Code' on the top to create a new cell, and wWrite `print('Hello, World!')` as shown in the screenshot below.
-1. Click on the _play_ triangle on the left of the cell, and select `Select Another Kernel`, and then `Python environments` and pick one from the obtained list (e.g., Python 3.x.yy)
+1. click on `+ Code` on the top to create a new cell, and write `print('Hello, World!')` as shown in the screenshot below.
+1. Click again on the _play_ triangle
 1. The python command will be executed printing `Hello, World` after the cell  
    - ![A screenshot of VSC after execution](https://raw.githubusercontent.com/EMbeDS-education/OCP_Python4Finance2025/main/vscExecuted2.png)
 
