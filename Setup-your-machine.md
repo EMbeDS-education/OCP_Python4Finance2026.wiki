@@ -55,7 +55,7 @@ We remark that we discourage the use of Google colab. However, we mention it as 
 1. Create a _virtual environment_ (more info found at the bottom of this page - in brief, a copy of the python installation will be done in the current folder): 
    - One the top-right, click on Select Kernel -> Python Environments -> Create Python Environment -> venv. 
    - Then pick the python installation to use
-   ![A screenshot of VSC with venv](https://raw.githubusercontent.com/EMbeDS-education/OCP_Python4Finance2025/main/venv.jpg)
+   ![A screenshot of VSC with venv](https://raw.githubusercontent.com/EMbeDS-education/OCP_Python4Finance2026/main/venv.jpg)
 1. In the cell, write `print('Hello, World!')` and click again on the _play_ triangle.
    - As shown in the screenshot below, the python command will be executed printing `Hello, World` after the cell  
    - ![Hello world](https://github.com/EMbeDS-education/OCP_Python4Finance2026/raw/main/vsc_hello.jpg)
