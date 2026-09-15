@@ -52,11 +52,13 @@ We remark that we discourage the use of Google colab. However, we mention it as 
      - Also note that the screenshot has a message 'Restricted mode'. Click on Manage and then Trust
 1. Click on `New File`, and select `Jupyter Notebook`. This will create a new file `.ipynb`
    - ![A screenshot of VSC](https://raw.githubusercontent.com/EMbeDS-education/OCP_Python4Finance2025/main/vsc.png)
+   - In the dark gray cell (a Code cell), write `print('Hello, World!')`. 
+     - This is a python instruction. In the following points, we will execute it.
 1. Create a _virtual environment_ (more info found at the bottom of this page - in brief, a copy of the python installation will be done in the current folder): 
    - One the top-right, click on Select Kernel -> Python Environments -> Create Python Environment -> venv. 
    - Then pick the python installation to use
    ![A screenshot of VSC with venv](https://raw.githubusercontent.com/EMbeDS-education/OCP_Python4Finance2026/main/venv.jpg)
-1. In the cell, write `print('Hello, World!')` and click again on the _play_ triangle.
+1. In the cell containing `print('Hello, World!')`, click on the _play_ triangle.
    - As shown in the screenshot below, the python command will be executed printing `Hello, World` after the cell  
    - ![Hello world](https://github.com/EMbeDS-education/OCP_Python4Finance2026/raw/main/vsc_hello.jpg)
 
