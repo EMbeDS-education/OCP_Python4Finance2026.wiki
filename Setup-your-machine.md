@@ -51,7 +51,7 @@ We remark that we discourage the use of Google colab. However, we mention it as 
      - Note that, on the left, it can be read the name of the picked folder (in this example, `test_ws`)
      - Also note that the screenshot has a message 'Restricted mode'. Click on Manage and then Trust
 1. Click on `New File`, and select `Jupyter Notebook`. This will create a new file `.ipynb`
-   - ![A screenshot of VSC](https://raw.githubusercontent.com/EMbeDS-education/OCP_Python4Finance2025/main/vsc.png)
+   - ![A screenshot of VSC](https://raw.githubusercontent.com/EMbeDS-education/OCP_Python4Finance2026/main/vsc.jpg)
    - In the dark gray cell (a Code cell), write `print('Hello, World!')`. 
      - This is a python instruction. In the following points, we will execute it.
 1. Create a _virtual environment_ (more info found at the bottom of this page - in brief, a copy of the python installation will be done in the current folder): 
