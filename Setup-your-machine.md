@@ -52,14 +52,13 @@ We remark that we discourage the use of Google colab. However, we mention it as 
      - Also note that the screenshot has a message 'Restricted mode'. Click on Manage and then Trust
 1. Click on `New File`, and select `Jupyter Notebook`. This will create a new file `.ipynb`
    - ![A screenshot of VSC](https://raw.githubusercontent.com/EMbeDS-education/OCP_Python4Finance2025/main/vsc.png)
-1. Write `%pip install ipykernel` in the first cell of the notebook as shown in the screenshot below.
-   - ![Install ipykernel](https://github.com/EMbeDS-education/OCP_Python4Finance2026/raw/main/vsc_pip_ipykernel.jpg)
-1. Click on the _play_ triangle on the left of the cell, and select `Select Another Kernel`, and then `Python environments` and pick one from the obtained list (e.g., Python 3.x.y) 
-   - Either a number of python packages will be installed, or messages like 'Requirement already satisfied' will be shown
-   - ![Install ipykernel](https://github.com/EMbeDS-education/OCP_Python4Finance2026/raw/main/vsc_pip_ipykernel_executed.jpg)
-1. click on `+ Code` on the top to create a new cell, write `print('Hello, World!')` and click again on the _play_ triangle.
+1. Create a _virtual environment_ (more info found at the bottom of this page - in brief, a copy of the python installation will be done in the current folder): 
+   - One the top-right, click on Select Kernel -> Python Environments -> Create Python Environment -> venv. 
+   - Then pick the python installation to use
+   ![A screenshot of VSC with venv](https://raw.githubusercontent.com/EMbeDS-education/OCP_Python4Finance2025/main/venv.jpg)
+1. In the cell, write `print('Hello, World!')` and click again on the _play_ triangle.
    - As shown in the screenshot below, the python command will be executed printing `Hello, World` after the cell  
-   - ![Install ipykernel](https://github.com/EMbeDS-education/OCP_Python4Finance2026/raw/main/vsc_helloWorld.jpg)
+   - ![Hello world](https://github.com/EMbeDS-education/OCP_Python4Finance2026/raw/main/vsc_hello.jpg)
 
 
 
