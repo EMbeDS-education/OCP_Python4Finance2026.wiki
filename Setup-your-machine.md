@@ -47,7 +47,7 @@ We remark that we discourage the use of Google colab. However, we mention it as 
 1. In the top menu, click on File -> Open Folder
    - Pick (or create) a folder that will contain all files for the current project (do not use desktop or other 'special' folders)
    - You should see something like this
-     - ![A screenshot of VSC with workspace configured](https://raw.githubusercontent.com/EMbeDS-education/OCP_Python4Finance2026/main/vsc_folder.jpg)
+     ![A screenshot of VSC with workspace configured](https://raw.githubusercontent.com/EMbeDS-education/OCP_Python4Finance2026/main/vsc_folder.jpg)
      - Note that, on the left, it can be read the name of the picked folder (in this example, `test_ws`)
      - Also note that the screenshot has a message 'Restricted mode'. Click on Manage and then Trust
 1. Click on `New File`, and select `Jupyter Notebook`. This will create a new file `.ipynb`
