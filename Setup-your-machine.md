@@ -55,7 +55,7 @@ We remark that we discourage the use of Google colab. However, we mention it as 
    - In the dark gray cell (a Code cell), write `print('Hello, World!')`. 
      - This is a python instruction. In the following points, we will execute it.
 1. Create a _virtual environment_ (more info found at the bottom of this page - in brief, a copy of the python installation will be done in the current folder): 
-   - One the top-right, click on Select Kernel -> Python Environments -> Create Python Environment -> venv. 
+   - On the top-right of the notebook, click on Select Kernel -> Python Environments -> Create Python Environment -> venv. 
    - Then pick the python installation to use
    ![A screenshot of VSC with venv](https://raw.githubusercontent.com/EMbeDS-education/OCP_Python4Finance2026/main/venv.jpg)
 1. In the cell containing `print('Hello, World!')`, click on the _play_ triangle.
