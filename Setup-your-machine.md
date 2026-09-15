@@ -71,8 +71,8 @@ We remark that we discourage the use of Google colab. However, we mention it as 
 ---
 ### On Virtual Environments - _no need to do anything now, reference material for class_
 
-In class, we will see how to create _virtual environments_. This will involve installing ipykernel and to add a new _kernel_ for this course. This will help you maintaining a clean Python installation
-- First of all, open Visula Studio Code, and do _open folder_. This is going to be a folder containing python/jupyter files
+In class, we will see how to create _virtual environments_. This will involve installing ipykernel and to add a new _kernel_ for this course. This will help you maintaining a clean Python installation.
+- First of all, open Visual Studio Code, and do _open folder_. This is going to be a folder containing python/jupyter files
   - You can repeat this procedure for any folder you like
   - I recommend using a different folder per different project, following this procedure. 
   - Click on Select Kernel in the top right of Visual Studio Code. Pick Select Another Kernel, Python Environments, Create Python Environment, Venv .... 
