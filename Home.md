@@ -34,7 +34,7 @@ In all classes, we will show how to exploit modern code editors and modern AI te
     - Fixing a compatibility issue arising if using python 3.9 or 3.10
     - Extending the analysis to the italian market
 * Assignments 
-    - [Assignments NumPy](https://github.com/EMbeDS-education/OCP_Python4Finance2026/raw/main/jupyter/jupyterNotebooks/classes_part_2_Assignments.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2026/blob/main/jupyter/jupyterNotebooks/assignments/classes_part_2_Assignments.ipynb)
+    - [Assignments NumPy](https://github.com/EMbeDS-education/OCP_Python4Finance2026/raw/main/jupyter/jupyterNotebooks/assignments/classes_part_2_Assignments.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/OCP_Python4Finance2026/blob/main/jupyter/jupyterNotebooks/assignments/classes_part_2_Assignments.ipynb)
 
 ---
 <img src="https://github.com/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/images/POLIMI.png" width="700">
